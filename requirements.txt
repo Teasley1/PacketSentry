@@ -1,0 +1,6 @@
+netmiko
+jinja2
+pandas
+numpy
+scikit-learn
+scapy
